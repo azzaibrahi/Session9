@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Session9/Session9.csproj" />
+  <Project Path="Session9.Tests/Session9.Tests.csproj" />
+</Solution>
